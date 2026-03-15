@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Meal Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🍽️ Random Meal Planner</h1>
+    <p class="subtitle">Reduce decision fatigue — let fate decide your meals</p>
+    <div class="header-actions">
+      <button id="generate-btn" class="btn btn-primary">Generate Meal Plan</button>
+      <button id="clear-btn" class="btn btn-secondary">Clear Plan</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="meal-grid" class="meal-grid"></div>
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <p>Fetching delicious meals...</p>
+    </div>
+    <div id="empty-state" class="empty-state">
+      <p>🍳</p>
+      <p>No meal plan yet. Click <strong>Generate Meal Plan</strong> to get started!</p>
+    </div>
+  </main>
+
+  <!-- Recipe Detail Modal -->
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal">
+      <button id="modal-close" class="modal-close">&times;</button>
+      <div id="modal-content" class="modal-content"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Powered by <a href="https://www.themealdb.com/" target="_blank" rel="noopener">TheMealDB</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
